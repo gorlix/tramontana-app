@@ -1,14 +1,36 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/copertina-it-scuro.webp"><img src="immagini/copertina-it-chiaro.webp" alt="Tramontana. Il nord delle tue giornate. Per te, per la coppia, per la famiglia." width="100%"></picture>
+
 # Tramontana
 
-Il calendario per la vita di tutti i giorni: per te, per la coppia, per la famiglia.
+**Il nord delle tue giornate.** Il calendario per la vita di tutti i giorni: per te, per la coppia, per la famiglia.
 
-Qui trovi solo l'app per Android, versione per versione. È una **beta**: funziona, ma può ancora avere difetti.
+**[Scarica per Android](https://github.com/gorlix/tramontana-app/releases/latest)** · [Ricevi gli aggiornamenti](#ricevere-gli-aggiornamenti) · [Read this in English](README.en.md)
 
-**Per entrare serve un invito.** Chiedilo a chi ti ha mandato qui, con l'indirizzo Google che userai.
+> **Per entrare serve un invito.** Chiedilo a chi ti ha mandato qui, con l'indirizzo Google che userai.
+> Tramontana è una **beta**: funziona, ma può ancora avere difetti.
 
-## Ricevere gli aggiornamenti con Obtainium (consigliato)
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/giorno-it-scuro.webp"><img src="immagini/giorno-it-chiaro.webp" alt="La giornata sul telefono, con gli impegni ora per ora" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/righe-it-scuro.webp"><img src="immagini/righe-it-chiaro.webp" alt="La settimana a righe, con i giorni della visita della nonna racchiusi insieme" width="49%"></picture>
+</p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/famiglia-it-scuro.webp"><img src="immagini/famiglia-it-chiaro.webp" alt="La pagina della famiglia: chi ne fa parte e i calendari in comune" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/fare-it-scuro.webp"><img src="immagini/fare-it-chiaro.webp" alt="Le cose da fare, divise tra oggi, questa settimana e quando capita" width="49%"></picture>
+</p>
 
-Obtainium controlla se è uscita una versione nuova e ti avvisa.
+## Che cosa ci trovi
+
+- **I tuoi calendari in un posto solo.** Google, iCloud, Outlook e gli altri che usano CalDAV. Finora abbiamo provato a fondo solo Google.
+- **La famiglia.** Calendari in comune, e ognuno vede ciò che lo riguarda. Ci sono anche i figli che non usano l'app.
+- **Gli impegni e le cose da fare**, uno accanto alle altre, con i promemoria.
+- **Otto widget** per la schermata Home.
+- **Sonno, passi e allenamenti** accanto alla giornata, se vuoi. Li legge Connessione Salute (Android 14 o più recente) e restano sul telefono.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/computer-it-scuro.webp"><img src="immagini/computer-it-chiaro.webp" alt="La settimana di Tramontana sullo schermo del computer" width="100%"></picture>
+
+## Ricevere gli aggiornamenti
+
+Il modo più comodo è Obtainium: controlla se è uscita una versione nuova e ti avvisa.
 
 1. Installa Obtainium da [obtainium.imranr.dev](https://obtainium.imranr.dev/).
 2. Aprilo, tocca **Aggiungi app** e incolla questo indirizzo:
@@ -35,8 +57,4 @@ Ogni versione ha un file `SHA256SUMS` con l'impronta dell'APK. Il certificato co
 
 ## Codice
 
-Il codice sorgente per ora non è pubblico.
-
----
-
-**In English.** Tramontana is a calendar for everyday life. This page only holds the Android beta. You need an invitation to sign in. To get updates, add `https://github.com/gorlix/tramontana-app` to [Obtainium](https://obtainium.imranr.dev/), or download the APK from the [latest release](https://github.com/gorlix/tramontana-app/releases/latest). The source code is not public for now.
+Qui trovi solo l'app, versione per versione. Il codice sorgente per ora non è pubblico.
