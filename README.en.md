@@ -4,7 +4,7 @@
 
 **The true north of your days.** The calendar for everyday life: for you, your partner and your family.
 
-**[Download for Android](https://github.com/gorlix/tramontana-app/releases/latest)** · [Get updates](#getting-updates) · [Leggi in italiano](README.md)
+**[Download for Android](https://github.com/gorlix/tramontana-app/releases/latest)** · **[Debian, Ubuntu and Mint](#installing-it-on-debian-ubuntu-and-mint)** · [Get updates](#getting-updates-on-android) · [Leggi in italiano](README.md)
 
 > **You need an invitation to sign in.** Ask whoever sent you here, and tell them the Google address you will use.
 > Tramontana is a **beta**: it works, but it may still have faults.
@@ -20,7 +20,7 @@
 
 ## What you get
 
-- **All your calendars in one place.** Google, iCloud, Outlook and others that use CalDAV. So far we have only tested Google thoroughly.
+- **The calendars you already use, all dressed up.** Google, iCloud, Outlook and others that use CalDAV. So far we have only tested Google thoroughly.
 - **Your family.** Shared calendars, and everyone sees what concerns them. Children who don't use the app are there too.
 - **Events and to-dos** side by side, with reminders.
 - **Eight widgets** for your Home screen.
@@ -28,7 +28,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="immagini/computer-en-scuro.webp"><img src="immagini/computer-en-chiaro.webp" alt="A week in Tramontana on a computer screen" width="100%"></picture>
 
-## Getting updates
+## Getting updates on Android
 
 The easiest way is Obtainium: it checks for new versions and lets you know.
 
@@ -41,15 +41,28 @@ The easiest way is Obtainium: it checks for new versions and lets you know.
 
 3. Tap **Add**, then **Install**. The first time, Android asks whether Obtainium may install apps: allow it.
 
-## Installing it by hand
+## Installing it by hand on Android
 
 Open the [latest release](https://github.com/gorlix/tramontana-app/releases/latest) and download the file ending in `-android.apk`. To update, install the new version over the one you have: don't uninstall anything.
 
-You need a 64-bit Android phone: almost any made since 2017.
+You need a 64-bit Android phone: almost any made since 2017. We have not tested it yet on versions of Android older than 16.
+
+## Installing it on Debian, Ubuntu and Mint
+
+You need a 64-bit computer. Here too, you can only sign in with an invitation.
+
+1. Open the [latest release](https://github.com/gorlix/tramontana-app/releases/latest) and download the file ending in `-linux.deb`.
+2. Double-click it and choose **Install**. If you prefer the terminal, go to the folder you downloaded it to and type:
+
+   ```text
+   sudo apt install ./file-name.deb
+   ```
+
+**On Linux the app does not update itself and does not tell you when a new version is out.** Check back here from time to time: if there is a new version, install it over the one you have.
 
 ## Checking that the file is ours
 
-Every release has a `SHA256SUMS` file with the fingerprint of the APK. The certificate we sign the app with has this SHA-256 fingerprint, which never changes:
+Every release has a `SHA256SUMS` file with the fingerprints of the files you download, for Android and for Linux. The certificate we sign the Android app with has this SHA-256 fingerprint, which never changes:
 
 ```text
 9bb563af95a374bc4f99282b8b85dbc96252ffcf1a68be9447881a76e6ba58b9
