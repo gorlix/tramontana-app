@@ -23,6 +23,7 @@
 - **The calendars you already use, all dressed up.** Google, iCloud, Outlook and others that use CalDAV. So far we have only tested Google thoroughly.
 - **Your family.** Shared calendars, and everyone sees what concerns them. Children who don't use the app are there too.
 - **Events and to-dos** side by side, with reminders.
+- **Birthdays** from your contacts, with the age they're turning and an alert.
 - **Eight widgets** for your Home screen.
 - **Sleep, steps and workouts** next to your day, if you want them. They come from Health Connect (Android 14 or later) and stay on your phone.
 

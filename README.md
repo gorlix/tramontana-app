@@ -23,6 +23,7 @@
 - **I calendari che usi già, vestiti a festa.** Google, iCloud, Outlook e gli altri che usano CalDAV. Finora abbiamo provato a fondo solo Google.
 - **La famiglia.** Calendari in comune, e ognuno vede ciò che lo riguarda. Ci sono anche i figli che non usano l'app.
 - **Gli impegni e le cose da fare**, uno accanto alle altre, con i promemoria.
+- **I compleanni** di chi hai in rubrica, con gli anni che compie e un avviso.
 - **Otto widget** per la schermata Home.
 - **Sonno, passi e allenamenti** accanto alla giornata, se vuoi. Li legge Connessione Salute (Android 14 o più recente) e restano sul telefono.
 
